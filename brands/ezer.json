@@ -181,48 +181,48 @@
     "rituel": {
       "label": "Rendez-vous",
       "eyebrow": "Votre projet",
-      "title": "VOTRE PEAU, *votre dessin.*",
-      "body": "Trois questions posées calmement. Une seule proposition, à affiner ensemble.",
+      "title": "VOTRE STYLE, *votre dessin.*",
+      "body": "Trois questions sur le trait, la présence et l’univers. Une seule proposition de départ, à affiner ensemble.",
       "questions": [
         {
-          "id": "zone",
-          "title": "Où le portez-vous ?",
+          "id": "trait",
+          "title": "Quel trait vous parle ?",
           "options": [
             {
-              "tag": "bras",
-              "label": "Le bras",
-              "hint": "Une pièce lisible, souvent visible"
+              "tag": "fin",
+              "label": "Une ligne fine",
+              "hint": "Presque invisible, délicate"
             },
             {
-              "tag": "dos",
-              "label": "Le dos",
-              "hint": "Une grande pièce, plusieurs séances"
+              "tag": "net",
+              "label": "Un contour franc",
+              "hint": "Net, lisible, sans hésitation"
             },
             {
-              "tag": "discret",
-              "label": "Un endroit discret",
-              "hint": "Poignet, cheville, derrière l’oreille"
+              "tag": "plein",
+              "label": "Des aplats profonds",
+              "hint": "Un noir dense, plein, assumé"
             }
           ]
         },
         {
-          "id": "taille",
-          "title": "Quelle taille imaginez-vous ?",
+          "id": "presence",
+          "title": "Quelle présence pour ce dessin ?",
           "options": [
             {
-              "tag": "fin",
-              "label": "Petit et fin",
-              "hint": "Quelques centimètres, trait délicat"
+              "tag": "discrete",
+              "label": "Discrète",
+              "hint": "On le découvre de près"
             },
             {
-              "tag": "moyen",
-              "label": "Moyen",
-              "hint": "Une main ouverte, une séance"
+              "tag": "lisible",
+              "label": "Lisible",
+              "hint": "Un motif qui se lit d’un coup d’œil"
             },
             {
-              "tag": "grand",
-              "label": "Grand",
-              "hint": "Plusieurs heures, aplats profonds"
+              "tag": "marquee",
+              "label": "Marquée",
+              "hint": "Une pièce forte qui tient l’espace"
             }
           ]
         },
@@ -263,7 +263,7 @@
       "label": "Atelier",
       "eyebrow": "Prendre rendez-vous",
       "title": "PARLONS DE / *votre dessin.*",
-      "body": "Un message avec votre idée, la zone et la taille. Une réponse sous quelques jours, puis une première discussion sans engagement.",
+      "body": "Un message avec votre idée, l’emplacement souhaité et la taille. Une réponse sous quelques jours, puis une première discussion sans engagement.",
       "newsletterLabel": "Votre e-mail",
       "newsletterCta": "Envoyer ma demande",
       "newsletterDone": "Merci. Je reviens vers vous vite."
@@ -355,8 +355,8 @@
       "image": "packs/ezer-phalene.webp",
       "ambient": "#3A2024",
       "tags": [
-        "bras",
         "fin",
+        "discrete",
         "delicat"
       ]
     },
@@ -389,8 +389,8 @@
       "image": "packs/ezer-soleil-noir.webp",
       "ambient": "#1C1214",
       "tags": [
-        "dos",
-        "moyen",
+        "plein",
+        "lisible",
         "graphique"
       ]
     },
@@ -423,8 +423,8 @@
       "image": "packs/ezer-dague.webp",
       "ambient": "#4A1418",
       "tags": [
-        "discret",
-        "grand",
+        "net",
+        "marquee",
         "tranchant"
       ]
     }
