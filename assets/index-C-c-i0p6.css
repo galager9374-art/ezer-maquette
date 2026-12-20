@@ -5,3 +5,7 @@ a[href="#hero"] [role=img]{height:56px!important}@media (max-width:480px){a[href
 ._cursorDot_h2syz_413 i{background:#fff!important;width:10px!important;height:10px!important;margin:-5px!important;box-shadow:0 0 0 2px rgba(0,0,0,.6),0 0 12px rgba(255,255,255,.8)!important}
 ._cursorRing_h2syz_414 i{border:2px solid #fff!important;width:42px!important;height:42px!important;margin:-21px!important;box-shadow:0 0 0 1.5px rgba(0,0,0,.5),inset 0 0 0 1.5px rgba(0,0,0,.35)!important}
 ._cursorHover_h2syz_463 i{background:rgba(158,210,75,.35)!important;width:64px!important;height:64px!important;margin:-32px!important}
+
+/* Ezer: les scènes vidéo ne doivent pas bloquer les clics sur les boutons de la scène voisine */
+#hero,#plongee,#torrefaction,#origine,#grain{pointer-events:none}
+#hero :is(a,button,input,select,textarea,label,[role=button]),#plongee :is(a,button,input,select,textarea,label,[role=button]),#torrefaction :is(a,button,input,select,textarea,label,[role=button]),#origine :is(a,button,input,select,textarea,label,[role=button]),#grain :is(a,button,input,select,textarea,label,[role=button]){pointer-events:auto}
