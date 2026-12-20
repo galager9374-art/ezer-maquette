@@ -21,8 +21,8 @@
     if(busy) return;
     if(rm||!document.body.animate){ jump(); return; }
     busy=true;
-    var a=document.querySelector('a[href="#'+id+'"]'), name=a&&a.textContent.trim();
-    if(!name||name.length>22) name=({hero:'Accueil'})[id]||'';
+    var names={hero:'Accueil',plongee:'Aiguille',torrefaction:'Machine',origine:'Atelier',grain:'Peau',roue:'Styles',rituel:'Rendez-vous',gamme:'Les flashs',final:'Contact'}, name=names[id]||'';
+    
     var o=document.createElement('div');
     o.setAttribute('aria-hidden','true');
     o.style.cssText='position:fixed;inset:0;z-index:99999;background:#0A0708;display:grid;place-content:center;justify-items:center;gap:18px;pointer-events:auto;clip-path:inset(100% 0 0 0)';
@@ -43,12 +43,13 @@
   };
 })();
 </script>
-    <script type="module" crossorigin src="./assets/index-BWTFUK97.js?v=ezer3"></script>
+    <script type="module" crossorigin src="./assets/index-BWTFUK97.js?v=ezer4"></script>
     <link rel="modulepreload" crossorigin href="./assets/react-C3c38EsY.js">
     <link rel="modulepreload" crossorigin href="./assets/zod-C70GBHyw.js">
     <link rel="modulepreload" crossorigin href="./assets/motion-BgIri4_6.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-C-c-i0p6.css?v=ezer3">
+    <link rel="stylesheet" crossorigin href="./assets/index-C-c-i0p6.css?v=ezer4">
       <style>#hero,#plongee,#torrefaction,#origine,#grain{pointer-events:none}#hero :is(a,button,input,select,textarea,label),#plongee :is(a,button,input,select,textarea,label),#torrefaction :is(a,button,input,select,textarea,label),#origine :is(a,button,input,select,textarea,label),#grain :is(a,button,input,select,textarea,label){pointer-events:auto}</style>
+  <style>.btn,.btn:hover,.btn:active{transform:none!important}[class*="_option_"],[class*="_option_"]:hover,[class*="_option_"]:focus-visible{transform:none!important}</style>
   </head>
   <body>
     <div id="root"></div>
