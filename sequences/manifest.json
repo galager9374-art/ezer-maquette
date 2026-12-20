@@ -1,0 +1,27 @@
+{
+  "ezer/hero": {
+    "desktop": 120,
+    "mobile": 75,
+    "placeholder": false
+  },
+  "ezer/plongee": {
+    "desktop": 120,
+    "mobile": 75,
+    "placeholder": false
+  },
+  "ezer/torrefaction": {
+    "desktop": 120,
+    "mobile": 75,
+    "placeholder": false
+  },
+  "ezer/origine": {
+    "desktop": 120,
+    "mobile": 75,
+    "placeholder": false
+  },
+  "ezer/grain": {
+    "desktop": 120,
+    "mobile": 75,
+    "placeholder": false
+  }
+}

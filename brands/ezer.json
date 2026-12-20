@@ -1,0 +1,454 @@
+{
+  "slug": "ezer",
+  "name": "Ezer · Atelier d’encre",
+  "tagline": "Blackwork et fineline, dessinés à la main à Paris.",
+  "logo": "logos/ezer.svg",
+  "theme": "or-noir",
+  "palette": {
+    "bg": "#0A0708",
+    "surface": "#150C0E",
+    "text": "#F3ECE8",
+    "muted": "#A89A98",
+    "accent": "#C8171E",
+    "accentHi": "#FF4A4A",
+    "cold1": "#E9D8D0",
+    "cold2": "#FBF3EE",
+    "raw": "#E0343A"
+  },
+  "fonts": {
+    "display": "Bricolage Grotesque",
+    "serif": "Instrument Serif",
+    "body": "Inter"
+  },
+  "kind": "the",
+  "currency": "€",
+  "disclaimer": {
+    "enabled": true,
+    "agency": "Studio Démo (maquette privée)"
+  },
+  "nav": {
+    "links": [
+      {
+        "label": "Machine",
+        "target": "torrefaction"
+      },
+      {
+        "label": "Atelier",
+        "target": "origine"
+      },
+      {
+        "label": "Styles",
+        "target": "roue"
+      },
+      {
+        "label": "Rendez-vous",
+        "target": "rituel"
+      }
+    ],
+    "shop": "Réserver"
+  },
+  "stats": [
+    {
+      "label": "Aiguille",
+      "value": 3,
+      "unit": "RL",
+      "decimals": 0
+    },
+    {
+      "label": "Séance",
+      "value": 3,
+      "unit": "h",
+      "decimals": 0
+    },
+    {
+      "label": "Cicatrisation",
+      "value": 30,
+      "unit": "j",
+      "decimals": 0
+    }
+  ],
+  "scenes": {
+    "hero": {
+      "label": "Accueil",
+      "sequence": "ezer/hero",
+      "scrollLength": 0.6,
+      "eyebrow": "Atelier de tatouage · Paris",
+      "title": "L’ENCRE A / *une mémoire.*",
+      "body": "Blackwork et fineline, dessinés à la main pour une seule peau. Un trait net, un aplat profond, une pointe de rouge quand le dessin le demande.",
+      "ctaPrimary": "Voir les flashs",
+      "ctaSecondary": "Trouver mon style"
+    },
+    "plongee": {
+      "label": "Aiguille",
+      "sequence": "ezer/plongee",
+      "scrollLength": 0.9,
+      "eyebrow": "Le geste",
+      "title": "LA POINTE TOUCHE, *le trait naît.*",
+      "body": "Une aiguille fine, une main sûre, une ligne qui ne tremble pas. L’encre se dépose en quelques centièmes de millimètre.",
+      "giant": "TRAIT",
+      "hotspots": [
+        {
+          "label": "3 RL · fineline",
+          "x": 50,
+          "y": 50,
+          "side": "right"
+        },
+        {
+          "label": "0,18 mm",
+          "x": 36,
+          "y": 64,
+          "side": "left"
+        }
+      ]
+    },
+    "torrefaction": {
+      "label": "Machine",
+      "sequence": "ezer/torrefaction",
+      "scrollLength": 1.05,
+      "eyebrow": "Le dessin",
+      "title": "DU CALQUE À *la peau.*",
+      "body": "Croquis, pochoir, traits puis aplats : chaque séance suit le même ordre, pour un dessin lisible et un noir bien tenu.",
+      "giant": "ENCRE",
+      "tempStart": 0,
+      "tempEnd": 100,
+      "unit": "%",
+      "steps": [
+        {
+          "at": 20,
+          "label": "Croquis"
+        },
+        {
+          "at": 40,
+          "label": "Pochoir"
+        },
+        {
+          "at": 70,
+          "label": "Traits"
+        },
+        {
+          "at": 100,
+          "label": "Aplats"
+        }
+      ]
+    },
+    "origine": {
+      "label": "Atelier",
+      "sequence": "ezer/origine",
+      "scrollLength": 0.9,
+      "eyebrow": "L’atelier",
+      "title": "UN ATELIER, *une seule chaise.*",
+      "body": "Un espace calme, du matériel stérile à usage unique et une seule personne à la fois. Le temps de bien parler du dessin avant de commencer.",
+      "giant": "ATELIER",
+      "altitude": 35,
+      "altitudeUnit": "m",
+      "region": "France · Paris",
+      "farm": "Atelier Ezer",
+      "coords": "48°51′N · 2°21′E"
+    },
+    "grain": {
+      "label": "Peau",
+      "sequence": "ezer/grain",
+      "scrollLength": 1.7,
+      "eyebrow": "Le temps",
+      "title": "TRENTE JOURS *pour cicatriser.*",
+      "body": "Un tatouage bien posé se soigne simplement. On vous remet un protocole écrit, et une retouche est incluse si le dessin en a besoin.",
+      "days": 30,
+      "steps": [
+        {
+          "label": "Film protecteur",
+          "value": "24 h"
+        },
+        {
+          "label": "Lavage doux",
+          "value": "2 semaines"
+        },
+        {
+          "label": "Croûtes",
+          "value": "1 semaine"
+        },
+        {
+          "label": "Retouche",
+          "value": "à 6 semaines"
+        }
+      ]
+    },
+    "roue": {
+      "label": "Styles",
+      "eyebrow": "La roue des styles",
+      "title": "CE QUE LE TRAIT *raconte.*",
+      "body": "Neuf univers, du trait le plus fin à l’aplat le plus noir. Parcourez la roue : chaque style désigne les flashs qui le portent."
+    },
+    "rituel": {
+      "label": "Rendez-vous",
+      "eyebrow": "Votre projet",
+      "title": "VOTRE PEAU, *votre dessin.*",
+      "body": "Trois questions posées calmement. Une seule proposition, à affiner ensemble.",
+      "questions": [
+        {
+          "id": "zone",
+          "title": "Où le portez-vous ?",
+          "options": [
+            {
+              "tag": "bras",
+              "label": "Le bras",
+              "hint": "Une pièce lisible, souvent visible"
+            },
+            {
+              "tag": "dos",
+              "label": "Le dos",
+              "hint": "Une grande pièce, plusieurs séances"
+            },
+            {
+              "tag": "discret",
+              "label": "Un endroit discret",
+              "hint": "Poignet, cheville, derrière l’oreille"
+            }
+          ]
+        },
+        {
+          "id": "taille",
+          "title": "Quelle taille imaginez-vous ?",
+          "options": [
+            {
+              "tag": "fin",
+              "label": "Petit et fin",
+              "hint": "Quelques centimètres, trait délicat"
+            },
+            {
+              "tag": "moyen",
+              "label": "Moyen",
+              "hint": "Une main ouverte, une séance"
+            },
+            {
+              "tag": "grand",
+              "label": "Grand",
+              "hint": "Plusieurs heures, aplats profonds"
+            }
+          ]
+        },
+        {
+          "id": "gout",
+          "title": "Quel univers vous attire ?",
+          "options": [
+            {
+              "tag": "delicat",
+              "label": "Délicat",
+              "hint": "Insectes, fleurs, lignes minces"
+            },
+            {
+              "tag": "graphique",
+              "label": "Graphique",
+              "hint": "Symboles, géométrie, noir plein"
+            },
+            {
+              "tag": "tranchant",
+              "label": "Tranchant",
+              "hint": "Lames, ornement, pointe de rouge"
+            }
+          ]
+        }
+      ],
+      "resultEyebrow": "Votre proposition",
+      "addToCart": "Demander ce flash",
+      "restart": "Recommencer"
+    },
+    "gamme": {
+      "label": "Flashs",
+      "eyebrow": "Les flashs",
+      "title": "TROIS DESSINS, *trois façons de porter l’encre.*",
+      "body": "Des dessins prêts à être tatoués, ajustés à votre peau. Chaque fiche indique le style, la durée et le tarif de départ.",
+      "addToCart": "Demander ce flash"
+    },
+    "final": {
+      "label": "Atelier",
+      "eyebrow": "Prendre rendez-vous",
+      "title": "PARLONS DE / *votre dessin.*",
+      "body": "Un message avec votre idée, la zone et la taille. Une réponse sous quelques jours, puis une première discussion sans engagement.",
+      "newsletterLabel": "Votre e-mail",
+      "newsletterCta": "Envoyer ma demande",
+      "newsletterDone": "Merci. Je reviens vers vous vite."
+    }
+  },
+  "aromas": [
+    {
+      "id": "fineline",
+      "label": "Fineline",
+      "family": "Délicat",
+      "color": "#E9D8D0"
+    },
+    {
+      "id": "botanique",
+      "label": "Botanique",
+      "family": "Délicat",
+      "color": "#C9B8B0"
+    },
+    {
+      "id": "insectes",
+      "label": "Insectes",
+      "family": "Délicat",
+      "color": "#B8908A"
+    },
+    {
+      "id": "dotwork",
+      "label": "Dotwork",
+      "family": "Graphique",
+      "color": "#9A8A88"
+    },
+    {
+      "id": "geometrie",
+      "label": "Géométrie",
+      "family": "Graphique",
+      "color": "#7A6A6A"
+    },
+    {
+      "id": "aplat",
+      "label": "Aplat noir",
+      "family": "Graphique",
+      "color": "#5A4A4C"
+    },
+    {
+      "id": "ornement",
+      "label": "Ornemental",
+      "family": "Tranchant",
+      "color": "#C85A5E"
+    },
+    {
+      "id": "lames",
+      "label": "Lames",
+      "family": "Tranchant",
+      "color": "#E0343A"
+    },
+    {
+      "id": "rouge",
+      "label": "Rouge encre",
+      "family": "Tranchant",
+      "color": "#C8171E"
+    }
+  ],
+  "products": [
+    {
+      "id": "phalene",
+      "name": "Phalène",
+      "origin": "Fineline · 1 h 30",
+      "tasting": "Un papillon de nuit au trait presque invisible, avec deux petits points rouges. Un dessin léger, à poser sur le bras ou l’épaule.",
+      "notes": [
+        "fineline",
+        "insectes",
+        "botanique"
+      ],
+      "details": [
+        {
+          "label": "Style",
+          "value": "Fineline"
+        },
+        {
+          "label": "Durée",
+          "value": "1 h 30"
+        },
+        {
+          "label": "Taille",
+          "value": "8 à 12 cm"
+        }
+      ],
+      "price": 150,
+      "weight": "1 h 30",
+      "image": "packs/ezer-phalene.webp",
+      "ambient": "#3A2024",
+      "tags": [
+        "bras",
+        "fin",
+        "delicat"
+      ]
+    },
+    {
+      "id": "soleil-noir",
+      "name": "Soleil noir",
+      "origin": "Blackwork · 2 h",
+      "tasting": "Un disque noir plein, des rayons tranchants et un œil rouge au centre. Un aplat profond pour une pièce graphique, sur le dos ou le bras.",
+      "notes": [
+        "aplat",
+        "geometrie",
+        "dotwork"
+      ],
+      "details": [
+        {
+          "label": "Style",
+          "value": "Blackwork"
+        },
+        {
+          "label": "Durée",
+          "value": "2 h"
+        },
+        {
+          "label": "Taille",
+          "value": "12 à 15 cm"
+        }
+      ],
+      "price": 260,
+      "weight": "2 h",
+      "image": "packs/ezer-soleil-noir.webp",
+      "ambient": "#1C1214",
+      "tags": [
+        "dos",
+        "moyen",
+        "graphique"
+      ]
+    },
+    {
+      "id": "dague-goutte",
+      "name": "Dague & Goutte",
+      "origin": "Blackwork + rouge · 3 h",
+      "tasting": "Une lame au trait net, une goutte rouge à la garde et une spirale d’encre. Une pièce nette et assez grande pour tenir l’espace.",
+      "notes": [
+        "lames",
+        "ornement",
+        "rouge"
+      ],
+      "details": [
+        {
+          "label": "Style",
+          "value": "Blackwork + rouge"
+        },
+        {
+          "label": "Durée",
+          "value": "3 h"
+        },
+        {
+          "label": "Taille",
+          "value": "15 à 20 cm"
+        }
+      ],
+      "price": 380,
+      "weight": "3 h",
+      "image": "packs/ezer-dague.webp",
+      "ambient": "#4A1418",
+      "tags": [
+        "discret",
+        "grand",
+        "tranchant"
+      ]
+    }
+  ],
+  "shop": {
+    "name": "Atelier Ezer",
+    "address": [
+      "Paris",
+      "adresse communiquée à la réservation"
+    ],
+    "hours": [
+      {
+        "days": "Mardi – samedi",
+        "hours": "11 h – 19 h"
+      },
+      {
+        "days": "Dimanche – lundi",
+        "hours": "Fermé"
+      }
+    ],
+    "note": "Sur rendez-vous uniquement. Premier échange sans engagement."
+  },
+  "links": {
+    "instagram": "https://www.instagram.com/ezer.artwork",
+    "email": "contact@exemple.fr"
+  }
+}
